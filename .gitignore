@@ -22,3 +22,5 @@ main.py
 
 # Executables
 *.exe
+# OAuth tokens
+data/

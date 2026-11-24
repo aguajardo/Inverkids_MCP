@@ -99,11 +99,11 @@ def get_activity_detail(
     ),
 )
 def generate_activity(
-    token: str,
     activity: dict,
     teacher: dict,
     module_ids: list[str],
     topic_ids: list[str],
+    token: str | None = None,
 ):
     return generate_activity_handler(
         token=token,
