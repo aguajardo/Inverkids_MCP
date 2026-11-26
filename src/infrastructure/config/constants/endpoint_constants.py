@@ -106,6 +106,11 @@ MCP_SCHOOL_DETAIL = f"{BASE}/mcp/get_school_detail"
 # Tags
 MCP_TAGS_LIST = f"{BASE}/mcp/get_tags"
 
+MCP_CATALOG_CHANGE_PREVIEW = f"{BASE}/mcp/catalog_change_preview"
+MCP_CATALOG_CHANGE_APPLY = f"{BASE}/mcp/catalog_change_apply"
+MCP_CATALOG_CHANGES_MINE = f"{BASE}/mcp/catalog_changes_mine"
+MCP_CATALOG_CHANGE_ROLLBACK = f"{BASE}/mcp/catalog_change_rollback"
+
 # Virtual Modules
 MCP_CREATE_VIRTUAL_MODULE = f"{BASE}/mcp/create_virtual_module"
 MCP_VIRTUAL_MODULES = f"{BASE}/mcp/get_virtual_modules_list"
