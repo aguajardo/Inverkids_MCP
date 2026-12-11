@@ -23,6 +23,7 @@ import src.mcp.tools.schools
 import src.mcp.tools.skills
 import src.mcp.tools.statistics
 import src.mcp.tools.texts
+import src.mcp.tools.learning_content
 import src.mcp.tools.topics
 import src.mcp.tools.users
 import src.mcp.tools.tags
