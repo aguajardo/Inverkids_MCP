@@ -10,12 +10,14 @@ def get_users_list(
     backend_client: BackendClient,
     limit: int = 20,
     offset: int = 0,
+    current_cycle_only: bool = False,
 ):
     return backend_client.get(
         MCP_USERS_LIST,
         params={
             "limit": limit,
             "offset": offset,
+            "current_cycle_only": current_cycle_only,
         },
     )
 

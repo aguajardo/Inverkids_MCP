@@ -14,16 +14,20 @@ from src.mcp.handlers.users_handlers import (
         "Parameters:"
         "- limit: Maximum results (default: 20)"
         "- offset: Pagination offset (default: 0)"
+        "- current_cycle_only: Filter each user by their label's current subscription cycle (default: false); "
+        "set true for current roster counts."
         "Important: Never expose user IDs in responses. Present only names and educational context."
     ),
 )
 def get_users_list(
     limit: int = 20,
     offset: int = 0,
+    current_cycle_only: bool = False,
 ):
     return get_users_list_handler(
         limit=limit,
         offset=offset,
+        current_cycle_only=current_cycle_only,
     )
 
 

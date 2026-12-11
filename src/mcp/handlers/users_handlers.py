@@ -13,11 +13,13 @@ def get_users_list_handler(
     backend_client: BackendClient,
     limit: int = 20,
     offset: int = 0,
+    current_cycle_only: bool = False,
 ):
     return get_users_list(
         backend_client=backend_client,
         limit=limit,
         offset=offset,
+        current_cycle_only=current_cycle_only,
     )
 
 
